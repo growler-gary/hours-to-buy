@@ -1,0 +1,7 @@
+# Copy this file to local.properties (that file is gitignored).
+# Android Studio will also add an sdk.dir=... line pointing at the Android SDK.
+#
+# Monthly after-tax take-home pay (not hourly, not gross).
+# The app turns this into an hourly figure using a 40-hour week and 52 weeks.
+# Do not put the real number in GitHub.
+MONTHLY_TAKE_HOME=

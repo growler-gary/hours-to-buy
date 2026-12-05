@@ -1,0 +1,42 @@
+plugins {
+    id "com.android.application"
+}
+
+def localProps = new Properties()
+def localFile = rootProject.file("local.properties")
+if (localFile.exists()) {
+    localFile.withReader("UTF-8") { localProps.load(it) }
+}
+def monthlyTakeHome = localProps.getProperty("MONTHLY_TAKE_HOME", System.getenv("MONTHLY_TAKE_HOME") ?: "")
+if (monthlyTakeHome == null || monthlyTakeHome.trim().isEmpty()) {
+    throw new GradleException("Set MONTHLY_TAKE_HOME in local.properties (monthly after-tax take-home; see local.properties.example).")
+}
+
+android {
+    namespace "island.singh.hourstobuy"
+    compileSdk 35
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    defaultConfig {
+        applicationId "island.singh.hourstobuy"
+        minSdk 26
+        targetSdk 35
+        versionCode 3
+        versionName "1.2"
+        buildConfigField "double", "MONTHLY_TAKE_HOME", monthlyTakeHome
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+}
