@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hours to Buy</string>
+    <string name="widget_label">Hours to Buy</string>
+    <string name="widget_desc">Price in hours of your after-tax work</string>
+    <string name="widget_empty">Tap to check a price</string>
+    <string name="blurb">Enter a price. Hours are your after-tax pay, at 40 hours a week.</string>
+    <string name="rate_label">Your after-tax hourly pay</string>
+    <string name="rate_hint">Take-home per hour, not gross</string>
+    <string name="price_label">Price</string>
+    <string name="price_hint">Amount</string>
+    <string name="save">Save rate</string>
+    <string name="check">How many hours</string>
+    <string name="result_empty">Enter a price</string>
+</resources>
